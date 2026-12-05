@@ -37,6 +37,7 @@ case_13_regime_stage2/post_stage2_macro.py
 case_13_regime_stage2/post_stage2_sigmaT.py
 case_13_regime_stage2/post_zhang3d.py
 case_13_regime_stage2/post_g2_stage2.py
+case_14_regime_stage2b/beta_film.py
 case_14_regime_stage2b/post_stage2b_3d.py
 case_14_regime_stage2b/post_blockD.py
 case_14_regime_stage2b/table_blockD.py  after: case_14_regime_stage2b/post_blockD.py
