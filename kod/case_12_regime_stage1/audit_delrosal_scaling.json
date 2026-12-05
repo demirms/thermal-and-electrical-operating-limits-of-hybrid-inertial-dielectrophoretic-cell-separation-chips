@@ -1,0 +1,81 @@
+{
+ "fig3_exponent_150_800": 0.9635539437088337,
+ "fig3_exponent_150_600": 0.8659389523463655,
+ "fig3_ratio_T400_over_T800": 0.463963963963964,
+ "quadratic_ratio_T400_over_T800": 0.25,
+ "fig3_T100_quadratic_from_T800": 0.346875,
+ "fig4": [
+  {
+   "Q": 2.13,
+   "exp": 12.4,
+   "sim": 13.6,
+   "adiabatic_outlet": 24.233125058909867,
+   "sim_over_adiabatic": 0.5612152773090091,
+   "Q_times_sim": 28.967999999999996
+  },
+  {
+   "Q": 4.2,
+   "exp": 9.7,
+   "sim": 10.4,
+   "adiabatic_outlet": 12.28965627987572,
+   "sim_over_adiabatic": 0.8462401033159872,
+   "Q_times_sim": 43.68000000000001
+  },
+  {
+   "Q": 5.3,
+   "exp": 9.2,
+   "sim": 9.0,
+   "adiabatic_outlet": 9.738972901033586,
+   "sim_over_adiabatic": 0.9241220908464424,
+   "Q_times_sim": 47.699999999999996
+  },
+  {
+   "Q": 21.3,
+   "exp": 3.6,
+   "sim": 2.4,
+   "adiabatic_outlet": 2.423312505890986,
+   "sim_over_adiabatic": 0.9903799011335458,
+   "Q_times_sim": 51.12
+  },
+  {
+   "Q": 30.4,
+   "exp": 2.7,
+   "sim": 1.6,
+   "adiabatic_outlet": 1.6979130386670398,
+   "sim_over_adiabatic": 0.9423333018610264,
+   "Q_times_sim": 48.64
+  },
+  {
+   "Q": 35.5,
+   "exp": 2.1,
+   "sim": 1.0,
+   "adiabatic_outlet": 1.453987503534592,
+   "sim_over_adiabatic": 0.687763820231629,
+   "Q_times_sim": 35.5
+  },
+  {
+   "Q": 53.0,
+   "exp": 0.5,
+   "sim": 0.4,
+   "adiabatic_outlet": 0.9738972901033588,
+   "sim_over_adiabatic": 0.41072092926508547,
+   "Q_times_sim": 21.200000000000003
+  }
+ ],
+ "lumped_fit_sim": {
+  "P_eff_W": 0.0046699830709963554,
+  "G_W_per_K": 0.00018378350623027943,
+  "P_eff_over_Ptot500": 1.2974357299405466
+ },
+ "lumped_fit_exp": {
+  "P_eff_W": 0.006344950768380022,
+  "G_W_per_K": 0.0003561684947939194,
+  "P_eff_over_Ptot500": 1.7627827995217138
+ },
+ "R_needed_800_K_per_W": 36144.19964170098,
+ "R_needed_500_K_per_W": 49885.28145331113,
+ "R_ourCFD_800_K_per_W": 3315.8374453908286,
+ "R_cond3d_800_K_per_W": 4180.155262909765,
+ "power_factor_needed_800": 10.90047393364929,
+ "power_factor_needed_500_vs_ourCFD": 15.04854368932039
+}

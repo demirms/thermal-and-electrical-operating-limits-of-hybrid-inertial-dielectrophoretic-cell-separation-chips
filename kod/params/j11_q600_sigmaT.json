@@ -1,0 +1,21 @@
+{
+ "runs": [
+  "q6_s0.04_V27_exp",
+  "q6_s0.04_V32.3_exp",
+  "q6_s0.04_V48_exp",
+  "q6_s0.14_V27_exp",
+  "q6_s0.04_V56.9_exp",
+  "q6_s0.04_V63.1_exp",
+  "q6_s0.04_V69.7_exp",
+  "q6_s0.04_V75.7_exp",
+  "q6_s0.04_V48_lin",
+  "q6_s0.14_V27_lin",
+  "q6_s0.04_V63.1_lin",
+  "q6_s0.04_V75.7_lin"
+ ],
+ "Q": 600,
+ "alpha": 0.02,
+ "hBot": 63.53,
+ "solver": "electroThermalCHTFoam_v3",
+ "cap": "fix"
+}

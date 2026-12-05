@@ -1,0 +1,90 @@
+{
+ "E_P2": {
+  "VC2_interp": {
+   "iso": 33.25,
+   "full": 33.375,
+   "noVisc": 33.375,
+   "noSigEps": 33.25,
+   "noACET": 33.375,
+   "localOnly": 33.333333333333336
+  },
+  "VC2_grid": {
+   "iso": 33.25,
+   "full": 33.5,
+   "noVisc": 33.5,
+   "noSigEps": 33.25,
+   "noACET": 33.5,
+   "localOnly": 33.5
+  },
+  "dTp_max": {
+   "iso": 0.0,
+   "full": 25.3808447537534,
+   "noVisc": 25.3821327488098,
+   "noSigEps": 20.479204889221347,
+   "noACET": 25.381224755489075,
+   "localOnly": 1.5403350326658265
+  },
+  "runtime_s": {
+   "iso": 42.056066036224365,
+   "full": 120.80185103416443,
+   "noVisc": 116.14488816261292,
+   "noSigEps": 109.51309490203857,
+   "noACET": 121.4842758178711,
+   "localOnly": 94.77552056312561
+  },
+  "total_vs_iso": 0.0037593984962406013,
+  "loo": {
+   "mu(T)": 0.0,
+   "sigma/eps(T) (+ACET, model structure)": 0.003745318352059925,
+   "ACET flow": 0.0,
+   "bulk heating": 0.0012484394506865708
+  },
+  "interaction": -0.0012484394506865706,
+  "G5_any_ge_10pct": false,
+  "max_abs_loo": 0.003745318352059925
+ },
+ "E_S15": {
+  "VC2_interp": {
+   "iso": 33.833333333333336,
+   "full": 33.875,
+   "noVisc": 33.875,
+   "noSigEps": 33.833333333333336,
+   "noACET": 33.875,
+   "localOnly": 33.875
+  },
+  "VC2_grid": {
+   "iso": 34.0,
+   "full": 34.0,
+   "noVisc": 34.0,
+   "noSigEps": 34.0,
+   "noACET": 34.0,
+   "localOnly": 34.0
+  },
+  "dTp_max": {
+   "iso": 0.0,
+   "full": 8.242503097839402,
+   "noVisc": 8.24259320550409,
+   "noSigEps": 7.680023135499446,
+   "noACET": 8.242542560468403,
+   "localOnly": 0.5727729857454632
+  },
+  "runtime_s": {
+   "iso": 38.9163703918457,
+   "full": 112.44448924064636,
+   "noVisc": 110.07841062545776,
+   "noSigEps": 103.13044786453247,
+   "noACET": 112.29790592193604,
+   "localOnly": 95.74962115287781
+  },
+  "total_vs_iso": 0.001231527093595989,
+  "loo": {
+   "mu(T)": 0.0,
+   "sigma/eps(T) (+ACET, model structure)": 0.0012300123001229312,
+   "ACET flow": 0.0,
+   "bulk heating": 0.0
+  },
+  "interaction": 0.0,
+  "G5_any_ge_10pct": false,
+  "max_abs_loo": 0.0012300123001229312
+ }
+}

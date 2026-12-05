@@ -1,0 +1,42 @@
+{
+ "etiket": "Table I",
+ "betik": "tables_params.py",
+ "parametreler": {
+  "W_um": 200,
+  "H_um": 40,
+  "electrode_um": [
+   20,
+   20
+  ],
+  "L_e_mm": [
+   13.5,
+   50
+  ],
+  "Q_uLmin": [
+   100,
+   300,
+   600
+  ],
+  "glass_mm": 1,
+  "k_glass": 1.05,
+  "PDMS_mm": 5,
+  "k_PDMS": 0.15,
+  "h_P": 7.82,
+  "alpha_sigma": 0.02,
+  "alpha_eps": -0.004,
+  "J": 0.4979,
+  "E_lim_kV_cm": 2.0,
+  "f_Hz": 1000000.0
+ },
+ "alan": "sources: kod/case_11_regime_plan/plan_regime_case11.json; kod/sympy_check/omega_tau_table.py",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-04"
+}

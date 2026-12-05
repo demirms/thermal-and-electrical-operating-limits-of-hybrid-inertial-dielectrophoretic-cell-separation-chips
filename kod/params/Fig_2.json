@@ -1,0 +1,24 @@
+{
+ "etiket": "Fig. 2",
+ "betik": "fig_p02_wedge.py",
+ "parametreler": {
+  "V_rms": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "meshes": "three, 2000-20000 cells"
+ },
+ "alan": "wedge between two coplanar electrodes, core band 2 r1 <= r <= r2/2",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-04"
+}

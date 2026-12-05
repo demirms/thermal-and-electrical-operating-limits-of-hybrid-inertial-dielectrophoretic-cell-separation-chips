@@ -1,0 +1,45 @@
+{
+ "pairs": [
+  [
+   "v_Q100_nom_const_fix",
+   "A_Q100_nom_M1",
+   "Q=100, 0.04 S/m, 27 Vpp, nominal, const"
+  ],
+  [
+   "v_Q300_nom_const_fix",
+   "mac_nom_M1",
+   "Q=300, 0.04 S/m, 27 Vpp, nominal, const"
+  ],
+  [
+   "v_Q600_nom_const_fix",
+   "A_Q600_nom_M1",
+   "Q=600, 0.04 S/m, 27 Vpp, nominal, const"
+  ],
+  [
+   "v_Q300_high_const_fix",
+   "mac_high_M1",
+   "Q=300, 0.04 S/m, 27 Vpp, high path, const"
+  ],
+  [
+   "v_Q300_s0.04_V48_exp_fix",
+   "B_Q300_s0.04_V48_exp",
+   "Q=300, 0.04 S/m, 48 Vpp, nominal, exponential sigma(T)"
+  ],
+  [
+   "v_Q300_nom_const_fixfull",
+   "mac_nom_M1",
+   "Q=300 nominal const, PDMS cap without subtracting the cap from the 5 mm lid (sensitivity)"
+  ]
+ ],
+ "identity": [
+  [
+   "id_Q100_nom_const_off",
+   "A_Q100_nom_M1"
+  ],
+  [
+   "id_Q300_s0.04_V48_exp_off",
+   "B_Q300_s0.04_V48_exp"
+  ]
+ ],
+ "threshold": 0.0005
+}

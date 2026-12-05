@@ -1,0 +1,32 @@
+{
+ "etiket": "Fig. 7",
+ "betik": "fig_p05_regime_map.py",
+ "parametreler": {
+  "Q_uLmin": [
+   100,
+   300,
+   600
+  ],
+  "Pe": [
+   58.111111111111114,
+   174.33333333333337,
+   348.66666666666674
+  ],
+  "L_e_mm": 13.5,
+  "L_e_bar_mm": 50,
+  "f_Hz": 1000000.0,
+  "thresholds": "5 K; CEM43 1 min; ratio 0.1; 60 C",
+  "E_lim_kV_cm": 2.0
+ },
+ "alan": "Zhang et al. (2018) device; Pe 58-349; Q = 600 with its own 2D conductivity gain, 3D band at all three flow rates",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-05"
+}

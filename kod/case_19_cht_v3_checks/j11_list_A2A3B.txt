@@ -1,0 +1,31 @@
+# A2: sigma(T) runs at Theta_b ~ 23-27 K (0.04 S/m), v3 with PDMS cap
+g_Q300_s0.04_V53.5_exp 1 0.04 53.5 63.53 300 13.5 exponential 0.02 fix 0
+g_Q300_s0.04_V58_exp 1 0.04 58 63.53 300 13.5 exponential 0.02 fix 0
+g_Q300_s0.04_V53.5_lin 1 0.04 53.5 63.53 300 13.5 linear 0.02 fix 0
+g_Q300_s0.04_V58_lin 1 0.04 58 63.53 300 13.5 linear 0.02 fix 0
+g_Q100_s0.04_V31_exp 1 0.04 31 63.53 100 13.5 exponential 0.02 fix 0
+g_Q100_s0.04_V33.5_exp 1 0.04 33.5 63.53 100 13.5 exponential 0.02 fix 0
+g_Q100_s0.04_V31_lin 1 0.04 31 63.53 100 13.5 linear 0.02 fix 0
+g_Q100_s0.04_V33.5_lin 1 0.04 33.5 63.53 100 13.5 linear 0.02 fix 0
+# A3: Joule off, ambient 12 K below the inlet; superposition check (Joule on + offset)
+amb_Q100_nom_off12 1 0 27 63.53 100 13.5 constant 0.02 fix -12
+amb_Q300_nom_off12 1 0 27 63.53 300 13.5 constant 0.02 fix -12
+amb_Q600_nom_off12 1 0 27 63.53 600 13.5 constant 0.02 fix -12
+amb_Q100_high_off12 1 0 27 1236 100 13.5 constant 0.02 fix -12
+amb_Q300_high_off12 1 0 27 1236 300 13.5 constant 0.02 fix -12
+amb_Q600_high_off12 1 0 27 1236 600 13.5 constant 0.02 fix -12
+sup_Q300_nom_const_off12 1 0.04 27 63.53 300 13.5 constant 0.02 fix -12
+sup_Q100_nom_const_off12 1 0.04 27 63.53 100 13.5 constant 0.02 fix -12
+# B: Q = 600 sigma(T) runs
+q6_s0.04_V27_exp 1 0.04 27 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V32.3_exp 1 0.04 32.3 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V48_exp 1 0.04 48 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.14_V27_exp 1 0.14 27 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V56.9_exp 1 0.04 56.9 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V63.1_exp 1 0.04 63.1 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V69.7_exp 1 0.04 69.7 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V75.7_exp 1 0.04 75.7 63.53 600 13.5 exponential 0.02 fix 0
+q6_s0.04_V48_lin 1 0.04 48 63.53 600 13.5 linear 0.02 fix 0
+q6_s0.14_V27_lin 1 0.14 27 63.53 600 13.5 linear 0.02 fix 0
+q6_s0.04_V63.1_lin 1 0.04 63.1 63.53 600 13.5 linear 0.02 fix 0
+q6_s0.04_V75.7_lin 1 0.04 75.7 63.53 600 13.5 linear 0.02 fix 0

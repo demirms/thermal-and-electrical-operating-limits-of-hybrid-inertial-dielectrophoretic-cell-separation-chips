@@ -1,0 +1,9 @@
+# A1: identity (v3, cap off) and verification (v3, PDMS cap) runs
+id_Q100_nom_const_off 1 0.04 27 63.53 100 13.5 constant 0.02 off 0
+id_Q300_s0.04_V48_exp_off 1 0.04 48 63.53 300 13.5 exponential 0.02 off 0
+v_Q100_nom_const_fix 1 0.04 27 63.53 100 13.5 constant 0.02 fix 0
+v_Q300_nom_const_fix 1 0.04 27 63.53 300 13.5 constant 0.02 fix 0
+v_Q600_nom_const_fix 1 0.04 27 63.53 600 13.5 constant 0.02 fix 0
+v_Q300_high_const_fix 1 0.04 27 1236 300 13.5 constant 0.02 fix 0
+v_Q300_s0.04_V48_exp_fix 1 0.04 48 63.53 300 13.5 exponential 0.02 fix 0
+v_Q300_nom_const_fixfull 1 0.04 27 63.53 300 13.5 constant 0.02 fixfull 0

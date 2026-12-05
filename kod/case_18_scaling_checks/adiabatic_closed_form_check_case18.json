@@ -1,0 +1,26 @@
+{
+ "exponential": {
+  "closed_form": "-log(-Theta*alpha + 1)/alpha",
+  "residual_simplified": "0",
+  "identical": true
+ },
+ "linear": {
+  "closed_form": "(exp(Theta*alpha) - 1)/alpha",
+  "residual_simplified": "0",
+  "identical": true
+ },
+ "gain_on_5K_line": {
+  "100": {
+   "Theta_b_5K": 4.614130694377992,
+   "g_adiabatic_exp": 1.049192188266512,
+   "g_peak_map": 1.063140534608892,
+   "ratio_of_excess": 1.2835479947915918
+  },
+  "300": {
+   "Theta_b_5K": 4.25353915146519,
+   "g_adiabatic_exp": 1.0451129287276524,
+   "g_peak_map": 1.059948134160029,
+   "ratio_of_excess": 1.3288459838627862
+  }
+ }
+}

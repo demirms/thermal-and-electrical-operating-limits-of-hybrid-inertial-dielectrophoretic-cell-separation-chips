@@ -1,0 +1,26 @@
+{
+ "exponential": {
+  "exact_K": 23.101772979827935,
+  "from_advected_K": 23.101508319407262,
+  "from_cells_K": 23.118664548999988,
+  "err_advected": -1.1456281771238253e-05,
+  "err_cells": 0.0007311806408452082,
+  "joule_W": 0.0241645066203,
+  "joule_exact_W": 0.024164454536900026,
+  "const_sigma_K": 18.5,
+  "depth_variation_K": 0.0,
+  "pass_1pct": true
+ },
+ "linear": {
+  "exact_K": 22.386730733166225,
+  "from_advected_K": 22.386446224378577,
+  "from_cells_K": 22.40209505949997,
+  "err_advected": -1.2708813584172418e-05,
+  "err_cells": 0.000686313982906972,
+  "joule_W": 0.023416551669,
+  "joule_exact_W": 0.023416520346891876,
+  "const_sigma_K": 18.5,
+  "depth_variation_K": 0.0,
+  "pass_1pct": true
+ }
+}

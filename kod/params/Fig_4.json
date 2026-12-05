@@ -1,0 +1,27 @@
+{
+ "etiket": "Fig. 4",
+ "betik": "fig_p_tfield.py",
+ "parametreler": {
+  "sigma_S_m": 0.04,
+  "Vpp": 27,
+  "Q_uLmin": [
+   300,
+   100
+  ],
+  "h_out_W_m2K": 63.53,
+  "h_top_W_m2K": 7.8194,
+  "L_e_mm": 13.5,
+  "conductivity": "constant"
+ },
+ "alan": "existing runs case_10 mac_nom_M1 and case_13 A_Q100_nom_M1; no new computation",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-04"
+}

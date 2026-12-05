@@ -1,0 +1,15 @@
+{
+ "dT_amb": -12.0,
+ "Q": [
+  100,
+  300,
+  600
+ ],
+ "paths": [
+  "nom",
+  "high"
+ ],
+ "sigma_off": 0.0,
+ "solver": "electroThermalCHTFoam_v3",
+ "cap": "fix"
+}

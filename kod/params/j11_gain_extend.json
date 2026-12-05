@@ -1,0 +1,17 @@
+{
+ "runs": [
+  "g_Q300_s0.04_V53.5_exp",
+  "g_Q300_s0.04_V58_exp",
+  "g_Q300_s0.04_V53.5_lin",
+  "g_Q300_s0.04_V58_lin",
+  "g_Q100_s0.04_V31_exp",
+  "g_Q100_s0.04_V33.5_exp",
+  "g_Q100_s0.04_V31_lin",
+  "g_Q100_s0.04_V33.5_lin"
+ ],
+ "sigma": 0.04,
+ "alpha": 0.02,
+ "hBot": 63.53,
+ "solver": "electroThermalCHTFoam_v3",
+ "cap": "fix"
+}

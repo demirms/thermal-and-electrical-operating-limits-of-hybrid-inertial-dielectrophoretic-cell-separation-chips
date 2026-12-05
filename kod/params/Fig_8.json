@@ -1,0 +1,34 @@
+{
+ "etiket": "Fig. 8",
+ "betik": "crossover_band.py",
+ "parametreler": {
+  "DeltaT_star_K": 5.0,
+  "J": 0.4979372732812598,
+  "W_m": 0.0002,
+  "H_m": 4e-05,
+  "L_e_m": 0.0135,
+  "L_e_long_m": 0.05,
+  "rho": 1000.0,
+  "cp": 4184.0,
+  "V_lim_Vpp": [
+   22.441982639222932,
+   31.73775621493062
+  ],
+  "V_lim_Vpp_height_band": [
+   19.457802265246073,
+   27.51748785748493
+  ],
+  "height_band_um": 9.186331696183098
+ },
+ "alan": "Q = 100, 300, 600 uL/min (Q = 600 with its own 2D conductivity gain; 3D band at all three flow rates)",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-05"
+}

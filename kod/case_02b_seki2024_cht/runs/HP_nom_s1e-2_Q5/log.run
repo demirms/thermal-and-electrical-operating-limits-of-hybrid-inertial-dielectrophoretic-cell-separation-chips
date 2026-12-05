@@ -1,0 +1,135 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : electroThermalCHTFoam
+Date   : Dec 02 2026
+Time   : 19:34:21
+Host   : "host"
+PID    : 45713
+I/O    : uncollated
+Case   : /home/user/of_runs/case_02b/HP_nom_s1e-2_Q5
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+kappaf: min = 0.603  max = 1.05
+  max |kappaf - harmonic|/kappaf = 2.737070044e-16
+  max |kappaf - old linear form|/kappaf = 0.2549969209
+
+Total Joule power in domain [W] = 0.002452955759
+
+GAMG:  Solving for T, Initial residual = 0.9999999986, Final residual = 0.2917479912, No Iterations 200
+Iter 1s  res(T) = 0.9999999986  Tmax = 308.0548297  hBot(mean) = 17.99  hTop(mean) = 13.77
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0008664537563  conducted out at inlet = 0.0002363976986  loss bottom = 0.0007764237986  loss top = 0.0005778814834  residual = -4.200977836e-06
+
+GAMG:  Solving for T, Initial residual = 0.03964397993, Final residual = 0.006227437551, No Iterations 200
+Iter 2s  res(T) = 0.03964397993  Tmax = 305.7167346  hBot(mean) = 26.985  hTop(mean) = 20.655
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.000731671983  conducted out at inlet = 0.0001618184949  loss bottom = 0.000897755108  loss top = 0.0006628932325  residual = -1.183059364e-06
+
+GAMG:  Solving for T, Initial residual = 0.0178080765, Final residual = 0.003970245719, No Iterations 200
+Iter 3s  res(T) = 0.0178080765  Tmax = 304.63366  hBot(mean) = 31.4825  hTop(mean) = 24.0975
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0006691244262  conducted out at inlet = 0.0001689121117  loss bottom = 0.0009307563738  loss top = 0.0006839421727  residual = 2.206745333e-07
+
+GAMG:  Solving for T, Initial residual = 0.009124634569, Final residual = 0.002723504696, No Iterations 200
+Iter 4s  res(T) = 0.009124634569  Tmax = 304.0875541  hBot(mean) = 33.73125  hTop(mean) = 25.81875
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0006375506472  conducted out at inlet = 0.000171183573  loss bottom = 0.0009484834659  loss top = 0.0006953707749  residual = 3.672979406e-07
+
+GAMG:  Solving for T, Initial residual = 0.00512493017, Final residual = 0.001832551625, No Iterations 200
+Iter 5s  res(T) = 0.00512493017  Tmax = 303.7859615  hBot(mean) = 34.855625  hTop(mean) = 26.679375
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0006200903399  conducted out at inlet = 0.0001710838494  loss bottom = 0.0009590943347  loss top = 0.0007024197565  residual = 2.674785878e-07
+
+GAMG:  Solving for T, Initial residual = 0.003006983743, Final residual = 0.001098403195, No Iterations 200
+Iter 6s  res(T) = 0.003006983743  Tmax = 303.6138326  hBot(mean) = 35.4178125  hTop(mean) = 27.1096875
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.000610111261  conducted out at inlet = 0.0001705209218  loss bottom = 0.0009654315682  loss top = 0.0007067313316  residual = 1.606763462e-07
+
+GAMG:  Solving for T, Initial residual = 0.00167886559, Final residual = 0.0006144736418, No Iterations 200
+Iter 7s  res(T) = 0.00167886559  Tmax = 303.5157155  hBot(mean) = 35.69890625  hTop(mean) = 27.32484375
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0006044148179  conducted out at inlet = 0.0001700568007  loss bottom = 0.0009691158955  loss top = 0.0007092793711  residual = 8.887379385e-08
+
+GAMG:  Solving for T, Initial residual = 0.0009072673529, Final residual = 0.0003194411938, No Iterations 200
+Iter 8s  res(T) = 0.0009072673529  Tmax = 303.4612438  hBot(mean) = 35.83945312  hTop(mean) = 27.43242188
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0006012478173  conducted out at inlet = 0.000169762506  loss bottom = 0.0009711788161  loss top = 0.0007107209024  residual = 4.57172191e-08
+
+GAMG:  Solving for T, Initial residual = 0.0004693726427, Final residual = 0.000153604714, No Iterations 200
+Iter 9s  res(T) = 0.0004693726427  Tmax = 303.432294  hBot(mean) = 35.90972656  hTop(mean) = 27.48621094
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005995624014  conducted out at inlet = 0.0001695984109  loss bottom = 0.000972279264  loss top = 0.000711493864  residual = 2.18186915e-08
+
+GAMG:  Solving for T, Initial residual = 0.0002307228803, Final residual = 6.926114646e-05, No Iterations 200
+Iter 10s  res(T) = 0.0002307228803  Tmax = 303.417717  hBot(mean) = 35.94486328  hTop(mean) = 27.51310547
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005987127558  conducted out at inlet = 0.0001695148126  loss bottom = 0.0009728343353  loss top = 0.0007118839154  residual = 9.93990862e-09
+
+GAMG:  Solving for T, Initial residual = 0.0001092927129, Final residual = 2.93857496e-05, No Iterations 200
+Iter 11s  res(T) = 0.0001092927129  Tmax = 303.4107863  hBot(mean) = 35.96243164  hTop(mean) = 27.52655273
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005983084458  conducted out at inlet = 0.0001694763663  loss bottom = 0.0009730983575  loss top = 0.0007120686343  residual = 3.955062282e-09
+
+GAMG:  Solving for T, Initial residual = 5.011841368e-05, Final residual = 1.214575068e-05, No Iterations 200
+Iter 12s  res(T) = 5.011841368e-05  Tmax = 303.4076598  hBot(mean) = 35.97121582  hTop(mean) = 27.53327637
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005981259887  conducted out at inlet = 0.0001694599856  loss bottom = 0.0009732172759  loss top = 0.0007121510413  residual = 1.467514086e-09
+
+GAMG:  Solving for T, Initial residual = 2.263882469e-05, Final residual = 4.868049016e-06, No Iterations 200
+Iter 13s  res(T) = 2.263882469e-05  Tmax = 303.4062986  hBot(mean) = 35.97560791  hTop(mean) = 27.53663818
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005980465843  conducted out at inlet = 0.0001694536458  loss bottom = 0.0009732687672  loss top = 0.0007121861956  residual = 5.660928867e-10
+
+GAMG:  Solving for T, Initial residual = 1.008435302e-05, Final residual = 2.083734588e-06, No Iterations 200
+Iter 14s  res(T) = 1.008435302e-05  Tmax = 303.405707  hBot(mean) = 35.97780396  hTop(mean) = 27.53831909
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005980121215  conducted out at inlet = 0.0001694513394  loss bottom = 0.0009732909578  loss top = 0.0007122010767  residual = 2.635217463e-10
+
+GAMG:  Solving for T, Initial residual = 4.67908024e-06, Final residual = 1.025574363e-06, No Iterations 200
+Iter 15s  res(T) = 4.67908024e-06  Tmax = 303.4054373  hBot(mean) = 35.97890198  hTop(mean) = 27.53915955
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979964435  conducted out at inlet = 0.0001694504976  loss bottom = 0.0009733009822  loss top = 0.0007122077067  residual = 1.290383477e-10
+
+GAMG:  Solving for T, Initial residual = 2.274155087e-06, Final residual = 6.469299147e-07, No Iterations 200
+Iter 16s  res(T) = 2.274155087e-06  Tmax = 303.4053028  hBot(mean) = 35.97945099  hTop(mean) = 27.53957977
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979886422  conducted out at inlet = 0.000169450103  loss bottom = 0.0009733059425  loss top = 0.0007122109835  residual = 8.787210965e-11
+
+GAMG:  Solving for T, Initial residual = 1.21477136e-06, Final residual = 4.081374179e-07, No Iterations 200
+Iter 17s  res(T) = 1.21477136e-06  Tmax = 303.4052297  hBot(mean) = 35.97972549  hTop(mean) = 27.53978989
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979844038  conducted out at inlet = 0.000169449868  loss bottom = 0.0009733086431  loss top = 0.0007122127897  residual = 5.44492498e-11
+
+GAMG:  Solving for T, Initial residual = 6.87435184e-07, Final residual = 2.401107752e-07, No Iterations 200
+Iter 18s  res(T) = 6.87435184e-07  Tmax = 303.4051882  hBot(mean) = 35.97986275  hTop(mean) = 27.53989494
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979819919  conducted out at inlet = 0.0001694497047  loss bottom = 0.0009733101874  loss top = 0.0007122138403  residual = 3.468268121e-11
+
+GAMG:  Solving for T, Initial residual = 3.808429581e-07, Final residual = 1.312805586e-07, No Iterations 200
+Iter 19s  res(T) = 3.808429581e-07  Tmax = 303.4051646  hBot(mean) = 35.97993137  hTop(mean) = 27.53994747
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979806226  conducted out at inlet = 0.0001694495978  loss bottom = 0.0009733110698  loss top = 0.0007122144492  residual = 1.94386807e-11
+
+GAMG:  Solving for T, Initial residual = 2.026793574e-07, Final residual = 6.633346487e-08, No Iterations 200
+Iter 20s  res(T) = 2.026793574e-07  Tmax = 303.4051517  hBot(mean) = 35.97996569  hTop(mean) = 27.53997374
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979798714  conducted out at inlet = 0.0001694495328  loss bottom = 0.0009733115566  loss top = 0.0007122147882  residual = 9.905608235e-12
+
+GAMG:  Solving for T, Initial residual = 1.026209768e-07, Final residual = 3.051313747e-08, No Iterations 200
+Iter 21s  res(T) = 1.026209768e-07  Tmax = 303.4051449  hBot(mean) = 35.97998284  hTop(mean) = 27.53998687
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979794792  conducted out at inlet = 0.0001694494969  loss bottom = 0.0009733118117  loss top = 0.0007122149666  residual = 4.622786312e-12
+
+GAMG:  Solving for T, Initial residual = 4.90197739e-08, Final residual = 1.312009771e-08, No Iterations 200
+Iter 22s  res(T) = 4.90197739e-08  Tmax = 303.4051416  hBot(mean) = 35.97999142  hTop(mean) = 27.53999343
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.000597979285  conducted out at inlet = 0.0001694494789  loss bottom = 0.0009733119382  loss top = 0.000712215055  residual = 1.863231899e-12
+
+GAMG:  Solving for T, Initial residual = 2.265866315e-08, Final residual = 5.424089399e-09, No Iterations 200
+Iter 23s  res(T) = 2.265866315e-08  Tmax = 303.40514  hBot(mean) = 35.97999571  hTop(mean) = 27.53999672
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979791936  conducted out at inlet = 0.0001694494705  loss bottom = 0.0009733119978  loss top = 0.0007122150964  residual = 6.823700676e-13
+
+GAMG:  Solving for T, Initial residual = 1.035667212e-08, Final residual = 2.214807003e-09, No Iterations 200
+Iter 24s  res(T) = 1.035667212e-08  Tmax = 303.4051393  hBot(mean) = 35.97999786  hTop(mean) = 27.53999836
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979791521  conducted out at inlet = 0.0001694494671  loss bottom = 0.0009733120248  loss top = 0.000712215115  residual = 1.718079888e-13
+
+GAMG:  Solving for T, Initial residual = 4.668013522e-09, Final residual = 9.18980545e-10, No Iterations 200
+Iter 25s  res(T) = 4.668013522e-09  Tmax = 303.405139  hBot(mean) = 35.97999893  hTop(mean) = 27.53999918
+  balance [W]: Joule = 0.002452955759  advected out-in = 0.0005979791335  conducted out at inlet = 0.0001694494656  loss bottom = 0.0009733120368  loss top = 0.0007122151231  residual = 2.361500752e-15
+
+Converged: initial residual 4.668013522e-09 < 1e-08
+
+End
+

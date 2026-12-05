@@ -1,0 +1,31 @@
+{
+ "etiket": "Fig. 6",
+ "betik": "fig_p04_mechanisms.py",
+ "parametreler": {
+  "levels": [
+   "0.04 S/m, 27 Vpp",
+   "0.04 S/m, 48 Vpp",
+   "0.015 S/m, 48 Vpp"
+  ],
+  "unit_cell_um": [
+   40,
+   40
+  ],
+  "particle_height_um": 16,
+  "alpha_sigma": 0.02,
+  "alpha_eps": -0.004,
+  "b_visc": 0.02,
+  "f_Hz": 1000000.0
+ },
+ "alan": "electrode unit cell, base at the local wall temperature; bulk bar from the 2D macro pilot at Q = 300",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+# Calculation chain of the paper. One script at a time, sequential; OpenFOAM runs are inputs (runs/ folders).
+# Post-processing scripts read the existing OpenFOAM results under each case's runs/ folder.
+girdi: case_10_thermal_pilot/runs
+girdi: case_12_regime_stage1/runs
+girdi: case_13_regime_stage2/runs
+girdi: case_14_regime_stage2b/runs
+girdi: case_19_cht_v3_checks/runs
+girdi: case_20_q600_checks/runs
+cikti: case_02b_seki2024_cht
+cikti: case_03_acet_wedge
+cikti: case_07_dalili2020
+cikti: case_08_zhang2018
+cikti: case_09_ide_analytic
+cikti: case_10_thermal_pilot
+cikti: case_11_regime_plan
+cikti: case_12_regime_stage1
+cikti: case_13_regime_stage2
+cikti: case_14_regime_stage2b
+cikti: case_15_result_map
+cikti: case_17_paper_figures
+cikti: case_18_scaling_checks
+cikti: fulltext_novelty
+cikti: params
+cikti: case_19_cht_v3_checks
+cikti: case_20_q600_checks
+case_02b_seki2024_cht/post_heat_path.py
+case_03_acet_wedge/post_acet_wedge.py
+case_03_acet_wedge/observed_order.py  after: case_03_acet_wedge/post_acet_wedge.py
+case_07_dalili2020/compare_case07.py
+case_09_ide_analytic/compare_case09.py
+case_10_thermal_pilot/post_case10.py
+case_11_regime_plan/plan_regime_case11.py
+case_12_regime_stage1/post_g2.py
+case_12_regime_stage1/post_buoy.py
+case_12_regime_stage1/post_delrosal.py
+case_13_regime_stage2/post_stage2_macro.py
+case_13_regime_stage2/post_stage2_sigmaT.py
+case_13_regime_stage2/post_zhang3d.py
+case_13_regime_stage2/post_g2_stage2.py
+case_14_regime_stage2b/post_stage2b_3d.py
+case_14_regime_stage2b/post_blockD.py
+case_14_regime_stage2b/table_blockD.py  after: case_14_regime_stage2b/post_blockD.py
+case_14_regime_stage2b/post_M2_blockD.py
+case_14_regime_stage2b/check_buoy_effect.py
+case_14_regime_stage2b/post_blockE.py
+case_14_regime_stage2b/post_blockE3.py  after: case_14_regime_stage2b/post_blockE.py
+# Post-processing of the v3 conjugate-section runs and consistency checks,
+# needed by the map below
+case_19_cht_v3_checks/j11_cht_fix_verify.py
+case_19_cht_v3_checks/j11_gain_extend.py
+case_19_cht_v3_checks/j11_q600_sigmaT.py
+case_19_cht_v3_checks/j11_ambient_offset.py
+case_19_cht_v3_checks/j13_consistency_checks.py
+case_19_cht_v3_checks/j15_vogel_check.py
+# 600 uL/min three-dimensional section, read by the map
+case_20_q600_checks/j22_post_q600_3d.py
+case_15_result_map/map_result_case15.py  after: case_13_regime_stage2/post_stage2_sigmaT.py, case_14_regime_stage2b/post_stage2b_3d.py, case_19_cht_v3_checks/j11_q600_sigmaT.py, case_19_cht_v3_checks/j13_consistency_checks.py, case_20_q600_checks/j22_post_q600_3d.py
+# j12 field part (V_lim at 11 um) does not depend on the map; the map reads its V_lim, j12 reads the map's r and g
+case_19_cht_v3_checks/j12_field_height_crossover.py  after: case_15_result_map/map_result_case15.py
+case_19_cht_v3_checks/j13_dose_exposure.py  after: case_15_result_map/map_result_case15.py
+case_15_result_map/phi_collapse_case15.py  after: case_15_result_map/map_result_case15.py
+fulltext_novelty/lit_fulltext_scaling_checks.py  after: case_15_result_map/map_result_case15.py
+case_17_paper_figures/fig_p01_schematic.py
+case_17_paper_figures/fig_p02_wedge.py  after: case_03_acet_wedge/post_acet_wedge.py
+case_17_paper_figures/fig_p03_seki.py  after: case_02b_seki2024_cht/post_heat_path.py
+case_17_paper_figures/fig_p_tfield.py
+case_17_paper_figures/fig_p_ucell.py
+case_17_paper_figures/fig_p04_mechanisms.py  after: case_14_regime_stage2b/table_blockD.py
+case_17_paper_figures/fig_p05_regime_map.py  after: case_15_result_map/map_result_case15.py
+case_17_paper_figures/crossover_band.py  after: case_15_result_map/map_result_case15.py, case_19_cht_v3_checks/j12_field_height_crossover.py
+case_17_paper_figures/fig_p07_phi.py  after: case_15_result_map/phi_collapse_case15.py
+case_17_paper_figures/tables_params.py  after: case_15_result_map/map_result_case15.py
+# Consistency checks and external-reference computations (existing results only)
+case_08_zhang2018/thresholds_case08.py
+case_17_paper_figures/check_closure_values.py  after: case_10_thermal_pilot/post_case10.py, case_15_result_map/map_result_case15.py, case_14_regime_stage2b/post_blockD.py
+case_18_scaling_checks/crossover_threshold_scaling_case18.py  after: case_15_result_map/map_result_case15.py
+case_18_scaling_checks/peak_ratio_heated_length_case18.py  after: case_13_regime_stage2/post_stage2_macro.py
+case_18_scaling_checks/dose_outlet_region_case18.py
+case_18_scaling_checks/adiabatic_closed_form_check_case18.py  after: case_15_result_map/map_result_case15.py
+# Checks on existing and new runs
+case_20_q600_checks/j21_post_m2.py
+case_20_q600_checks/j23_independent_check.py
+case_20_q600_checks/dean_number_arithmetic.py

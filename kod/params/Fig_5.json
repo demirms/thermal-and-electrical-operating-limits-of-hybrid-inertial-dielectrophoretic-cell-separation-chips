@@ -1,0 +1,26 @@
+{
+ "etiket": "Fig. 5",
+ "betik": "fig_p_ucell.py",
+ "parametreler": {
+  "sigma_S_m": 0.04,
+  "Vpp": 48,
+  "f_Hz": 1000000.0,
+  "cell_um": [
+   40,
+   40
+  ],
+  "acet": "on",
+  "particle_height_um": 16
+ },
+ "alan": "existing run case_14 D_P2_48_full; no new computation",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-04"
+}

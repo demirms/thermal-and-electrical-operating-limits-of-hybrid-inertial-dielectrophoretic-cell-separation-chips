@@ -1,0 +1,31 @@
+{
+ "etiket": "Fig. 3",
+ "betik": "fig_p03_seki.py",
+ "parametreler": {
+  "sigma_S_m": [
+   0.01,
+   0.04
+  ],
+  "Q_mL_h": [
+   10,
+   5
+  ],
+  "h_out_W_m2K": [
+   61.27,
+   63.53,
+   1236
+  ],
+  "channel_length_mm": 36
+ },
+ "alan": "Seki and Tada (2024) device; (c) uses linearity in sigma (x4)",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-04"
+}

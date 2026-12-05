@@ -1,0 +1,23 @@
+{
+ "etiket": "Fig. 9",
+ "betik": "fig_p07_phi.py",
+ "parametreler": {
+  "H_m": 4e-05,
+  "L_e_mm": [
+   13.5,
+   50
+  ],
+  "heat_paths": "low/nominal/high"
+ },
+ "alan": "this device 2D and 3D (Q = 100, 300, 600); Seki and Tada (2024) model and measurement; del Rosal et al. (2013) qualitative",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-05"
+}

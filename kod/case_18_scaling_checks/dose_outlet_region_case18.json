@@ -1,0 +1,212 @@
+{
+ "note": "dT_max values are the domain peak rise (floor) for which t43 = 60 s",
+ "cases": {
+  "100": {
+   "h16um": {
+    "u_m_s": 0.3,
+    "t_res_electrodes_ms": 45.00000000000001,
+    "t_res_electrodes_plus_outlet_ms": 61.66666666666667,
+    "t_res_domain_ms": 71.66666666666667,
+    "f_max_on_path": 0.9715453109293096,
+    "f_at_outlet": 0.9572924106225459,
+    "f_at_electrode_end": 0.9707977320629112,
+    "inlet37": {
+     "A_paper_const_peak_electrodes": 16.38082178394093,
+     "B_const_peak_electrodes_outlet": 15.926255920475448,
+     "C_profile_electrodes": 20.732340210742855,
+     "D_profile_whole_domain": 18.173020124185204,
+     "D_minus_C": -2.5593200865576513,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 1.7921983402442727,
+     "D_share_of_dose_downstream": 0.7966830260910785,
+     "dose_at_A_whole_domain_s": 18.507456471122133,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 15.161730383643611
+    },
+    "inlet25": {
+     "A_paper_const_peak_electrodes": 28.38082178394093,
+     "B_const_peak_electrodes_outlet": 27.926255920475448,
+     "C_profile_electrodes": 33.80470740306789,
+     "D_profile_whole_domain": 30.756109296222846,
+     "D_minus_C": -3.0485981068450414,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 2.375287512281915,
+     "D_share_of_dose_downstream": 0.8590201323568715,
+     "dose_at_A_whole_domain_s": 12.41909252405314,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 24.801995095261343
+    }
+   },
+   "h10um": {
+    "u_m_s": 0.234375,
+    "t_res_electrodes_ms": 57.60000000000001,
+    "t_res_electrodes_plus_outlet_ms": 78.93333333333332,
+    "t_res_domain_ms": 91.73333333333333,
+    "f_max_on_path": 0.9842613840752078,
+    "f_at_outlet": 0.9569020918868102,
+    "f_at_electrode_end": 0.9840515653938364,
+    "inlet37": {
+     "A_paper_const_peak_electrodes": 16.024677973715654,
+     "B_const_peak_electrodes_outlet": 15.570112110250179,
+     "C_profile_electrodes": 19.999379124016677,
+     "D_profile_whole_domain": 17.733305427525053,
+     "D_minus_C": -2.266073696491624,
+     "B_minus_A": -0.4545658634654757,
+     "D_minus_A": 1.7086274538093988,
+     "D_share_of_dose_downstream": 0.7608230471729273,
+     "dose_at_A_whole_domain_s": 19.533929097728926,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 14.695146901977825
+    },
+    "inlet25": {
+     "A_paper_const_peak_electrodes": 28.024677973715654,
+     "B_const_peak_electrodes_outlet": 27.57011211025018,
+     "C_profile_electrodes": 32.885592364533046,
+     "D_profile_whole_domain": 30.303798462342986,
+     "D_minus_C": -2.5817939021900607,
+     "B_minus_A": -0.4545658634654757,
+     "D_minus_A": 2.2791204886273313,
+     "D_share_of_dose_downstream": 0.8144001970923636,
+     "dose_at_A_whole_domain_s": 13.213405366985077,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 24.315851759258855
+    }
+   },
+   "dTmax_domain_run_K": 17.908599500000037
+  },
+  "300": {
+   "h16um": {
+    "u_m_s": 0.9000000000000002,
+    "t_res_electrodes_ms": 14.999999999999998,
+    "t_res_electrodes_plus_outlet_ms": 20.55555555555555,
+    "t_res_domain_ms": 23.888888888888882,
+    "f_max_on_path": 0.910900478243318,
+    "f_at_outlet": 0.8933279449176617,
+    "f_at_electrode_end": 0.9080824193224561,
+    "inlet37": {
+     "A_paper_const_peak_electrodes": 17.965784284662085,
+     "B_const_peak_electrodes_outlet": 17.511218421196602,
+     "C_profile_electrodes": 24.05590904905073,
+     "D_profile_whole_domain": 21.27295011436842,
+     "D_minus_C": -2.782958934682309,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 3.307165829706335,
+     "D_share_of_dose_downstream": 0.8040439486172859,
+     "dose_at_A_whole_domain_s": 7.901745996369312,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 44.250049249107285
+    },
+    "inlet25": {
+     "A_paper_const_peak_electrodes": 29.965784284662085,
+     "B_const_peak_electrodes_outlet": 29.511218421196602,
+     "C_profile_electrodes": 37.98936174806404,
+     "D_profile_whole_domain": 34.74932475803125,
+     "D_minus_C": -3.2400369900327917,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 4.783540473369165,
+     "D_share_of_dose_downstream": 0.8578992024636182,
+     "dose_at_A_whole_domain_s": 3.1115316692350468,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 117.34178485932748
+    }
+   },
+   "h10um": {
+    "u_m_s": 0.7031250000000002,
+    "t_res_electrodes_ms": 19.199999999999996,
+    "t_res_electrodes_plus_outlet_ms": 26.3111111111111,
+    "t_res_domain_ms": 30.57777777777777,
+    "f_max_on_path": 0.9501512622052992,
+    "f_at_outlet": 0.8929538054936,
+    "f_at_electrode_end": 0.9500078704842991,
+    "inlet37": {
+     "A_paper_const_peak_electrodes": 17.609640474436816,
+     "B_const_peak_electrodes_outlet": 17.155074610971333,
+     "C_profile_electrodes": 22.489645873556935,
+     "D_profile_whole_domain": 20.551133849158905,
+     "D_minus_C": -1.9385120243980296,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 2.9414933747220893,
+     "D_share_of_dose_downstream": 0.6953307336121745,
+     "dose_at_A_whole_domain_s": 9.69365745161615,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 41.80809216894916
+    },
+    "inlet25": {
+     "A_paper_const_peak_electrodes": 29.609640474436816,
+     "B_const_peak_electrodes_outlet": 29.155074610971333,
+     "C_profile_electrodes": 35.807313704029525,
+     "D_profile_whole_domain": 33.86097465597906,
+     "D_minus_C": -1.9463390480504685,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 4.251334181542241,
+     "D_share_of_dose_downstream": 0.707003320904583,
+     "dose_at_A_whole_domain_s": 4.172198561838347,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 113.02578106473851
+    }
+   },
+   "dTmax_domain_run_K": 6.495100700000023
+  },
+  "600": {
+   "h16um": {
+    "u_m_s": 1.8000000000000005,
+    "t_res_electrodes_ms": 7.499999999999999,
+    "t_res_electrodes_plus_outlet_ms": 10.277777777777775,
+    "t_res_domain_ms": 11.944444444444441,
+    "f_max_on_path": 0.8340710298915396,
+    "f_at_outlet": 0.8059745785779953,
+    "f_at_electrode_end": 0.828641797565139,
+    "inlet37": {
+     "A_paper_const_peak_electrodes": 18.965784284662085,
+     "B_const_peak_electrodes_outlet": 18.511218421196602,
+     "C_profile_electrodes": 27.63789727087806,
+     "D_profile_whole_domain": 24.63334034470269,
+     "D_minus_C": -3.0045569261753684,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 5.6675560600406065,
+     "D_share_of_dose_downstream": 0.8003813360326252,
+     "dose_at_A_whole_domain_s": 2.548202277951232,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 165.66457513253064
+    },
+    "inlet25": {
+     "A_paper_const_peak_electrodes": 30.965784284662085,
+     "B_const_peak_electrodes_outlet": 30.511218421196602,
+     "C_profile_electrodes": 42.87889189959108,
+     "D_profile_whole_domain": 39.43893713083289,
+     "D_minus_C": -3.4399547687581915,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 8.473152846170805,
+     "D_share_of_dose_downstream": 0.8493526498120254,
+     "dose_at_A_whole_domain_s": 0.5095890939773462,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 861.5146325184886
+    }
+   },
+   "h10um": {
+    "u_m_s": 1.4062500000000004,
+    "t_res_electrodes_ms": 9.599999999999998,
+    "t_res_electrodes_plus_outlet_ms": 13.15555555555555,
+    "t_res_domain_ms": 15.288888888888884,
+    "f_max_on_path": 0.9060735957405208,
+    "f_at_outlet": 0.806056852422916,
+    "f_at_electrode_end": 0.9058702488262379,
+    "inlet37": {
+     "A_paper_const_peak_electrodes": 18.609640474436816,
+     "B_const_peak_electrodes_outlet": 18.155074610971333,
+     "C_profile_electrodes": 24.687216605188752,
+     "D_profile_whole_domain": 23.163025565462473,
+     "D_minus_C": -1.5241910397262792,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 4.553385091025657,
+     "D_share_of_dose_downstream": 0.5911456697187611,
+     "dose_at_A_whole_domain_s": 4.259290114013638,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 153.05099633265596
+    },
+    "inlet25": {
+     "A_paper_const_peak_electrodes": 30.609640474436816,
+     "B_const_peak_electrodes_outlet": 30.155074610971333,
+     "C_profile_electrodes": 38.63323966575653,
+     "D_profile_whole_domain": 37.2642369661928,
+     "D_minus_C": -1.3690026995637297,
+     "B_minus_A": -0.4545658634654828,
+     "D_minus_A": 6.6545964917559814,
+     "D_share_of_dose_downstream": 0.5614736430146965,
+     "dose_at_A_whole_domain_s": 1.1602333566722838,
+     "extra_hot_outlet_length_for_D_equal_A_mm": 810.8248789374428
+    }
+   },
+   "dTmax_domain_run_K": 3.614902500000028
+  }
+ }
+}

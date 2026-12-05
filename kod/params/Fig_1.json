@@ -1,0 +1,26 @@
+{
+ "etiket": "Fig. 1",
+ "betik": "fig_p01_schematic.py",
+ "parametreler": {
+  "W_um": 200,
+  "H_um": 40,
+  "finger_um": 20,
+  "gap_um": 20,
+  "L_e_mm": 13.5,
+  "glass_mm": 1.0,
+  "PDMS_mm": 5.0,
+  "upstream_mm": 3.0,
+  "downstream_mm": 5.0
+ },
+ "alan": "schematic, not to scale",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-05"
+}

@@ -1,0 +1,251 @@
+{
+ "dr_Q2.13_E800_tg1.0": {
+  "params": {
+   "Q_uLmin": 2.13,
+   "E_nw_Vcm": 800.0,
+   "t_glass": 0.001,
+   "cells": 268800,
+   "level": 1.0
+  },
+  "sections": [
+   {
+    "section": 1,
+    "spot_K": 2.0890077031250227,
+    "spot_cells": 32,
+    "max_K": 2.9188438000000474
+   },
+   {
+    "section": 2,
+    "spot_K": 2.1131829750000217,
+    "spot_cells": 32,
+    "max_K": 2.9389733000000433
+   },
+   {
+    "section": 3,
+    "spot_K": 2.1131911218750203,
+    "spot_cells": 32,
+    "max_K": 2.9389810000000125
+   },
+   {
+    "section": 4,
+    "spot_K": 2.113191878125022,
+    "spot_cells": 32,
+    "max_K": 2.938981800000022
+   },
+   {
+    "section": 5,
+    "spot_K": 2.115199193750028,
+    "spot_cells": 32,
+    "max_K": 2.9472719000000325
+   }
+  ],
+  "spot_mean_K": 2.108754574375023,
+  "spot_range_K": [
+   2.0890077031250227,
+   2.115199193750028
+  ],
+  "spot_mean_500Vcm_K": 0.8237322556152433,
+  "fluid_max_K": 2.9472719000000325,
+  "solid_max_K": 2.4411056000000144,
+  "haz_section3": {
+   "upstream": {
+    "T_end_K": 0.9640711908896297,
+    "half_distance_um": 87.50000000000077
+   },
+   "downstream": {
+    "T_end_K": 2.3709442916944155,
+    "half_distance_um": 52.999999999999226
+   }
+  },
+  "balance": {
+   "joule_W": 0.004607225894,
+   "advected_W": 1.583142012e-05,
+   "loss_bottom_W": 0.004247076604,
+   "loss_top_W": 3.410305027e-05,
+   "inlet_conduction_W": 9.2997758e-06,
+   "residual_W": 0.0003009150439,
+   "advected_share": 0.0034362153027090105,
+   "bottom_share": 0.9218294699921219
+  },
+  "div_flux_W_per_K": {
+   "max_cell": 2.535269278e-06,
+   "sum_abs": 0.001342516868
+  },
+  "rhoCpQ_W_per_K": 0.000148532,
+  "Theta_total_K": 62.036812188619294,
+  "walltime": "exit 0 wall 89 s",
+  "peak_rss_GB": 0.3085136413574219,
+  "G4": {
+   "measured_K": 23.0,
+   "ratio": 0.0916849814945662,
+   "ratio_max_section": 0.09196518233695775,
+   "pass_0p5_2": false
+  }
+ },
+ "dr_Q2.13_E800_tg0.5": {
+  "params": {
+   "Q_uLmin": 2.13,
+   "E_nw_Vcm": 800.0,
+   "t_glass": 0.0005,
+   "cells": 268800,
+   "level": 1.0
+  },
+  "sections": [
+   {
+    "section": 1,
+    "spot_K": 1.9892907062500234,
+    "spot_cells": 32,
+    "max_K": 2.8184087000000204
+   },
+   {
+    "section": 2,
+    "spot_K": 2.012146868750021,
+    "spot_cells": 32,
+    "max_K": 2.8372664000000327
+   },
+   {
+    "section": 3,
+    "spot_K": 2.0121469656250266,
+    "spot_cells": 32,
+    "max_K": 2.8372664999999984
+   },
+   {
+    "section": 4,
+    "spot_K": 2.0121469656250266,
+    "spot_cells": 32,
+    "max_K": 2.8372664999999984
+   },
+   {
+    "section": 5,
+    "spot_K": 2.0139054718750256,
+    "spot_cells": 32,
+    "max_K": 2.845305900000028
+   }
+  ],
+  "spot_mean_K": 2.0079273956250243,
+  "spot_range_K": [
+   1.9892907062500234,
+   2.0139054718750256
+  ],
+  "spot_mean_500Vcm_K": 0.7843466389160251,
+  "fluid_max_K": 2.845305900000028,
+  "solid_max_K": 2.339465700000005,
+  "haz_section3": {
+   "upstream": {
+    "T_end_K": 0.8374546999872687,
+    "half_distance_um": 70.99999999999989
+   },
+   "downstream": {
+    "T_end_K": 2.134696224210099,
+    "half_distance_um": 51.000000000000696
+   }
+  },
+  "balance": {
+   "joule_W": 0.004607225894,
+   "advected_W": 1.155507703e-05,
+   "loss_bottom_W": 0.004258117565,
+   "loss_top_W": 1.832648772e-05,
+   "inlet_conduction_W": 7.084916435e-06,
+   "residual_W": 0.0003121418477,
+   "advected_share": 0.0025080335316417196,
+   "bottom_share": 0.9242259144587105
+  },
+  "div_flux_W_per_K": {
+   "max_cell": 2.535269278e-06,
+   "sum_abs": 0.001342516868
+  },
+  "rhoCpQ_W_per_K": 0.000148532,
+  "Theta_total_K": 62.036812188619294,
+  "walltime": "exit 0 wall 91 s",
+  "peak_rss_GB": 0.30832672119140625,
+  "G4": {
+   "measured_K": 23.0,
+   "ratio": 0.0873011911141315,
+   "ratio_max_section": 0.0875611074728272,
+   "pass_0p5_2": false
+  }
+ },
+ "dr_Q2.13_E800_tg2.0": {
+  "params": {
+   "Q_uLmin": 2.13,
+   "E_nw_Vcm": 800.0,
+   "t_glass": 0.002,
+   "cells": 268800,
+   "level": 1.0
+  },
+  "sections": [
+   {
+    "section": 1,
+    "spot_K": 2.1770122218750214,
+    "spot_cells": 32,
+    "max_K": 3.0074609000000123
+   },
+   {
+    "section": 2,
+    "spot_K": 2.2060082937500236,
+    "spot_cells": 32,
+    "max_K": 3.0322345000000155
+   },
+   {
+    "section": 3,
+    "spot_K": 2.2062633687500255,
+    "spot_cells": 32,
+    "max_K": 3.032481100000041
+   },
+   {
+    "section": 4,
+    "spot_K": 2.206223800000028,
+    "spot_cells": 32,
+    "max_K": 3.032439199999999
+   },
+   {
+    "section": 5,
+    "spot_K": 2.206786278125035,
+    "spot_cells": 32,
+    "max_K": 3.0392475000000445
+   }
+  ],
+  "spot_mean_K": 2.2004587925000267,
+  "spot_range_K": [
+   2.1770122218750214,
+   2.206786278125035
+  ],
+  "spot_mean_500Vcm_K": 0.859554215820323,
+  "fluid_max_K": 3.0392475000000445,
+  "solid_max_K": 2.531544600000018,
+  "haz_section3": {
+   "upstream": {
+    "T_end_K": 1.0501756979488228,
+    "half_distance_um": 113.00000000000026
+   },
+   "downstream": {
+    "T_end_K": 2.466505759686804,
+    "half_distance_um": 56.49999999999926
+   }
+  },
+  "balance": {
+   "joule_W": 0.004607225894,
+   "advected_W": 2.074311479e-05,
+   "loss_bottom_W": 0.004230678601,
+   "loss_top_W": 6.547517302e-05,
+   "inlet_conduction_W": 1.184340117e-05,
+   "residual_W": 0.0002784856042,
+   "advected_share": 0.004502300357578256,
+   "bottom_share": 0.918270277676122
+  },
+  "div_flux_W_per_K": {
+   "max_cell": 2.535269278e-06,
+   "sum_abs": 0.001342516868
+  },
+  "rhoCpQ_W_per_K": 0.000148532,
+  "Theta_total_K": 62.036812188619294,
+  "walltime": "exit 0 wall 92 s",
+  "peak_rss_GB": 0.3146934509277344,
+  "G4": {
+   "measured_K": 23.0,
+   "ratio": 0.09567212141304464,
+   "ratio_max_section": 0.09594722948369717,
+   "pass_0p5_2": false
+  }
+ }
+}

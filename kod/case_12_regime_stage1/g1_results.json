@@ -1,0 +1,47 @@
+{
+ "g1_mic_v3": {
+  "ref": "mic_P2_27_M1",
+  "fields": {
+   "T": {
+    "rel_max_diff": 0.0,
+    "n": 10000,
+    "pass_1e6": true
+   },
+   "U": {
+    "rel_max_diff": 0.0,
+    "n": 10000,
+    "pass_1e6": true
+   },
+   "p": {
+    "rel_max_diff": 0.0,
+    "n": 10000,
+    "pass_1e6": true
+   },
+   "phiE": {
+    "rel_max_diff": 0.0,
+    "n": 10000,
+    "pass_1e6": true
+   },
+   "FET": {
+    "rel_max_diff": 0.0,
+    "n": 10000,
+    "pass_1e6": true
+   }
+  }
+ },
+ "g1_mac_chtv2": {
+  "ref": "mac_nom_M1",
+  "fields": {
+   "T": {
+    "rel_max_diff": 0.0,
+    "n": 28700,
+    "pass_1e6": true
+   },
+   "qJoule": {
+    "rel_max_diff": 0.0,
+    "n": 28700,
+    "pass_1e6": true
+   }
+  }
+ }
+}

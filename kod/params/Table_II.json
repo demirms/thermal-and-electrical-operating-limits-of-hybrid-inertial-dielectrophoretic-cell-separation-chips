@@ -1,0 +1,23 @@
+{
+ "etiket": "Table II",
+ "betik": "tables_params.py",
+ "parametreler": {
+  "sources": [
+   "kod/case_13_regime_stage2/blockA_results.json",
+   "kod/case_14_regime_stage2b/stage2b_3d_results.json",
+   "kod/case_14_regime_stage2b/blockD_M2.json",
+   "kod/case_03_acet_wedge/acet_wedge_summary.csv"
+  ]
+ },
+ "alan": "mesh pairs M1/M2 of the conjugate section, three-dimensional section and unit cell",
+ "ag": null,
+ "tolerans": null,
+ "baslangic": null,
+ "yazilim": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ },
+ "tarih": "2026-12-04"
+}
