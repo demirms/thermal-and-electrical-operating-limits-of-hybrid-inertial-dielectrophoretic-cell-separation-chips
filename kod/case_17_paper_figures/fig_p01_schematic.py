@@ -38,8 +38,8 @@ ax.text(5.0, 4.3, "PDMS lid: series resistance $h_{top}$", ha="center", fontsize
 ax.text(5.0, 0.35, "outer path $h_{out}$: low, nominal, high", ha="center", fontsize=10)
 ax.text(4.8, 2.2, "Joule source over $L_e$", ha="center", fontsize=10)
 ax.annotate("", xy=(2.0, 3.35), xytext=(0.7, 3.35), arrowprops=dict(arrowstyle="->", lw=0.8))
-ax.text(0.6, 5.3, "$x$: flow, $y$: depth\nchannel 40 µm (not to scale)", fontsize=10)
-ax.text(0.55, 3.75, "$T_0$", fontsize=10)
+ax.text(0.6, 5.3, "$x$: flow, $y$: height\nchannel 40 µm (not to scale)", fontsize=10)
+ax.text(0.4, 3.1, "$T_0$", ha="right", fontsize=10)   # beside the channel inlet (the 9 pt subscript no longer fits above the box)
 ax.annotate("", xy=(2.2, 2.85), xytext=(7.4, 2.85), arrowprops=dict(arrowstyle="<->", lw=0.6))
 # (c) unit cell across the fingers
 ax = fig.add_axes([0.20, 0.03, 0.60, 0.46])

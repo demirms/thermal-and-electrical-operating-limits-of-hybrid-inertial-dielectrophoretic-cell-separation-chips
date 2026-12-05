@@ -8,7 +8,8 @@ Output: sekil/fig_p07_phi.(pdf|png), kod/params/Fig_9.json"""
 import json
 import os
 from matplotlib.lines import Line2D
-from _common import plt, WIDE, save, kaydet, KOD, plain_log_ticks, raise_subscript_text
+from _common import plt, WIDE, save, kaydet, KOD, plain_log_ticks, raise_subscript_text, sub_ge_8pt
+sub_ge_8pt()   # sub- and superscripts >= 8 pt (9 pt at 10 pt text)
 
 D = json.load(open(os.path.join(KOD, "case_15_result_map", "phi_collapse_case15.json")))
 H = 3.85  # figure height in inches; key lettering 8 pt (printed 1:1 at 170 mm)
@@ -58,7 +59,7 @@ def k(marker, fc, label, ms=4, **kw):
 h = [k("o", "k", "this device, 2D, $Q$ = 100 µL/min"), k("s", "k", "this device, 2D, $Q$ = 300 µL/min"),
      k("D", "k", "this device, 2D, $Q$ = 600 µL/min"), k("P", "k", "this device, 2D, 50 mm heated length"),
      k("o", "white", "this device, 3D, single channel"), k("o", "0.45", "this device, 3D, flanked leg"),
-     k("X", "k", "Seki and Tada, model, mixture mean", ms=5), k("x", "k", "Seki and Tada, measured, local", ms=6),
+     k("X", "k", "Seki and Tada, model, mixed-mean", ms=5), k("x", "k", "Seki and Tada, measured, local", ms=6),
      k("h", "white", "del Rosal et al., measured, local"), k("h", "k", "del Rosal et al., model, 800 V/cm")]
 KTOP = TOP + PH + 0.47
 LK = dict(loc="upper left", fontsize=8, frameon=False, ncol=1, borderaxespad=0, alignment="left",

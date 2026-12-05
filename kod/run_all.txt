@@ -81,3 +81,5 @@ case_18_scaling_checks/adiabatic_closed_form_check_case18.py  after: case_15_res
 case_20_q600_checks/j21_post_m2.py
 case_20_q600_checks/j23_independent_check.py
 case_20_q600_checks/dean_number_arithmetic.py
+case_12_regime_stage1/audit_delrosal_conduction3d.py
+case_12_regime_stage1/audit_delrosal_scaling.py  after: case_12_regime_stage1/audit_delrosal_conduction3d.py

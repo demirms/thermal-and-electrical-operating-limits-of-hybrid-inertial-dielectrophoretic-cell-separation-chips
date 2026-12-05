@@ -89,7 +89,7 @@ def draw(name, height_band):
     ax.yaxis.set_minor_formatter(NullFormatter())
     ax.set_xlabel(r"$Q$ [µL/min]")
     ax.set_ylabel(r"$\sigma_\times$ [S/m]")
-    fig.subplots_adjust(left=0.17, right=0.80, bottom=0.15, top=0.97)
+    fig.subplots_adjust(left=0.22, right=0.80, bottom=0.15, top=0.97)
     ax.tick_params(axis="y", labelsize=9)   # log tick labels hold mathtext exponents
     raise_subscript_text(fig, 9)
     save(fig, name)

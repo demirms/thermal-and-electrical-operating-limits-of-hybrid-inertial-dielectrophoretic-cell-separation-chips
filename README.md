@@ -51,7 +51,7 @@ for comparison with measurements of the cited papers.
    `sekil/<name>.pdf` and `.png` next to `kod/` and the parameter records to `kod/params/`.
    `fig_p01_schematic.py`, `fig_p04_mechanisms.py`, `fig_p05_regime_map.py`, `crossover_band.py` and `fig_p07_phi.py`
    read only the small result files in the repository; `fig_p02_wedge.py`, `fig_p03_seki.py`, `fig_p_tfield.py` and
-   `fig_p_ucell.py` also read OpenFOAM results from `runs/` folders.
+   `fig_p_ucell.py` also read OpenFOAM results from `runs/` folders; without them `fig_p02_wedge.py` still runs but panel (b) is drawn empty.
 
 Because the result files of the analysis scripts and the solver logs of the coverage-test runs are included, the result map,
 Table III and Figs. 1, 6, 7, 8 and 9 can be recomputed without any OpenFOAM run (`map_result_case15.py`,
@@ -70,6 +70,7 @@ Table III and Figs. 1, 6, 7, 8 and 9 can be recomputed without any OpenFOAM run 
 | `case_02b_seki2024_cht/` (`setup_case02b.py`, `run_*.sh`, `heat_path_fin_model.py`, `post_case02b.py`, `post_heat_path.py`) | coverage test of the thermal model against measured wall temperatures: heat-path band, rises along the channel, transient | Methods (coverage test), Fig. 3 |
 | `case_06_cht_interface_fix/rerun_seki.sh` | re-runs of the coverage-test cases with the conjugate solver in its final form | Methods (coverage test), Fig. 3 |
 | `case_12_regime_stage1/setup_delrosal.py`, `post_delrosal.py` | flow-through electroporation device of del Rosal et al.: local rise, energy residual | Methods (qualitative comparison) |
+| `case_12_regime_stage1/audit_delrosal_conduction3d.py` (`audit_delrosal_conduction3d.json`), `audit_delrosal_scaling.py` (`audit_delrosal_scaling.json`) | independent audit of the del Rosal et al. device without OpenFOAM: published field definition against the printed voltages, Joule power partition, pure-conduction three-dimensional finite-volume estimate of the local rise with its energy balance and a grid check; scaling of the published rises with field strength and flow rate (the second script uses fixed constants printed by the first). They need no `runs/` folder; the first one solves several three-dimensional conduction problems and takes about half a minute on one core | supporting check (the numbers are not in the main text) |
 | `case_07_dalili2020/` (`setup_case07.py`, `traj_case07.py`, `compare_case07.py`) | capture criterion of the tilted electrode pair, flow-rate ratio against the published values | Methods (particle model) |
 | `case_08_zhang2018/thresholds_case08.py` and `dean/` (`dean_field_case08.py`, `dean_traj_case08.py`) | vertical force balance and equilibrium heights of the beads, Dean secondary flow and trajectory model | Methods (field limit height, particle model) |
 | `case_10_thermal_pilot/` (`setup_case10_macro.py`, `setup_case10_micro.py`, `run_case10.sh`, `post_case10.py`) | two-dimensional conjugate section and electrode unit cell at the reference operating points: temperature rises, flow, transients | Table I, Results and Discussion (first paragraphs), Figs. 4 and 5 |

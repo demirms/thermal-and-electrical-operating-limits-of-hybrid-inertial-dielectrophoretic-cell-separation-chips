@@ -1,0 +1,155 @@
+{
+ "eq1": {
+  "L_eq_m": 0.0028960817717206136,
+  "V_at_500": 144.80408858603067,
+  "V_at_800": 231.6865417376491,
+  "paper_V_at_500": 145.0,
+  "paper_V_at_800": 232.0,
+  "alt_nominal_V_over_Ltot_V_at_800": 1760.0000000000002,
+  "alt_E_wide_800_V": 2566.0377358490564
+ },
+ "power_800": {
+  "P_narrow_each_W": 0.0006363392000000002,
+  "P_narrow_total_W": 0.003181696000000001,
+  "P_wide_total_W": 0.00603275578875639,
+  "P_total_W": 0.00921445178875639,
+  "V2_over_R_W": 0.009214451788756392,
+  "current_uA": 39.77120000000001,
+  "rhoCpQ_2p13_W_per_K": 0.000148532,
+  "adiabatic_rise_per_narrow_K": 4.284189265612799,
+  "adiabatic_outlet_K": 62.03681219371173,
+  "fluid_layer_bound_narrow_K": 3.3517866666666674
+ },
+ "conduction_800Vcm": [
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 1.8133888958013833e-12,
+   "spot_K": 2.6597084715700654,
+   "fluid_max_K": 2.975320209674351,
+   "wide_mid_K": 0.2171289350964692,
+   "case": "A_dirichlet_tg1_lev",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 1.4
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00015908480000000004,
+   "balance_rel": 1.7924099056835574e-12,
+   "spot_K": 2.52319310836738,
+   "fluid_max_K": 2.8363560497848512,
+   "wide_mid_K": 0.01853525776859171,
+   "case": "A_dirichlet_tg1_lev",
+   "source": "narrow",
+   "level": 1.0,
+   "wall_s": 1.4
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.0002513648245315163,
+   "balance_rel": 1.8331360569846385e-12,
+   "spot_K": 0.13651536320244065,
+   "fluid_max_K": 0.20507401422875662,
+   "wide_mid_K": 0.19859367732788155,
+   "case": "A_dirichlet_tg1_lev",
+   "source": "wide",
+   "level": 1.0,
+   "wall_s": 1.4
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 1.3859943971259807e-12,
+   "spot_K": 2.5600128092795873,
+   "fluid_max_K": 2.8771551619432114,
+   "wide_mid_K": 0.15336472007631072,
+   "case": "A_dirichlet_tg0.5",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 1.3
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 2.500178572288433e-13,
+   "spot_K": 2.7505137016994894,
+   "fluid_max_K": 3.064291896001797,
+   "wide_mid_K": 0.2956488290548954,
+   "case": "A_dirichlet_tg2",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 1.5
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 3.8552674339724964e-13,
+   "spot_K": 2.659886558277614,
+   "fluid_max_K": 2.9754925690804916,
+   "wide_mid_K": 0.2171368244451179,
+   "case": "A_dirichlet_tg1_Zb12.5",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 1.7
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 2.299424666853757e-13,
+   "spot_K": 2.7526940377282987,
+   "fluid_max_K": 3.0678564668212016,
+   "wide_mid_K": 0.30249341869975854,
+   "case": "B_hc1000_tg1",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 1.8
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 2.0286710443925163e-13,
+   "spot_K": 3.0963569751022293,
+   "fluid_max_K": 3.410781643135809,
+   "wide_mid_K": 0.642961434980785,
+   "case": "C_hc100_tg1",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 2.1
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00041044962453151636,
+   "balance_rel": 1.29816456349831e-12,
+   "spot_K": 5.383898499435828,
+   "fluid_max_K": 5.696907793759987,
+   "wide_mid_K": 2.930479983764618,
+   "case": "D_adiabatic_bottom_tg1",
+   "source": "all",
+   "level": 1.0,
+   "wall_s": 2.3
+  },
+  {
+   "cells": 68080,
+   "P_halfcell_W": 0.00015908480000000004,
+   "balance_rel": 1.3565748734840763e-12,
+   "spot_K": 3.583491814834318,
+   "fluid_max_K": 3.895566987443722,
+   "wide_mid_K": 1.0663238466677065,
+   "case": "D_adiabatic_bottom_tg1",
+   "source": "narrow",
+   "level": 1.0,
+   "wall_s": 2.2
+  }
+ ],
+ "grid_check": {
+  "cells": 131100,
+  "P_halfcell_W": 0.00041044962453151625,
+  "balance_rel": 1.6609744175963731e-12,
+  "spot_K": 2.644000461453669,
+  "fluid_max_K": 2.9630578808317973,
+  "wide_mid_K": 0.2165566277668586,
+  "case": "A_dirichlet_tg1_fine",
+  "level": 1.25
+ }
+}

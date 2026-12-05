@@ -17,7 +17,7 @@
   "b_visc": 0.02,
   "f_Hz": 1000000.0
  },
- "alan": "electrode unit cell, base at the local wall temperature; bulk bar from the 2D macro pilot at Q = 300",
+ "alan": "electrode unit cell, base at the local wall temperature; bulk bar from the viscosity fall at the bulk temperature, Q = 300",
  "ag": null,
  "tolerans": null,
  "baslangic": null,

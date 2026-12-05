@@ -96,7 +96,9 @@ if mesh:
     ax[1].loglog(m[:, 0], ref, "k-", lw=0.4, alpha=0.6, label="slope $-1$ (2nd order)")
 ax[1].set_xlabel("number of cells")
 ax[1].set_ylabel("relative error")
-ax[1].legend(frameon=False, fontsize=9)
+lo_, hi_ = ax[1].get_ylim()
+ax[1].set_ylim(lo_ / 10, hi_)   # room below the data for the 9 pt key
+ax[1].legend(frameon=False, fontsize=9, loc="lower right")
 ax[1].text(0.02, 0.04, "(b)", transform=ax[1].transAxes, va="bottom")
 ax[1].xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
 ax[1].set_xticks([2e3, 5e3, 1e4, 2e4])
